@@ -5,7 +5,10 @@ import (
 	"math"
 )
 
-// Run standalone: `go run ./02-numeric-types` (from 01-data-types)
+// ============================================================================
+// TOPIC 02: NUMERIC TYPES
+// `go run ./02-numeric-types` (from 01-data-types)
+// ============================================================================
 func main() {
 	Integers()
 	Floats()

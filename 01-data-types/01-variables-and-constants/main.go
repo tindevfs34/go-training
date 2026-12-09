@@ -9,7 +9,7 @@ import (
 
 // ============================================================================
 // TOPIC 01: VARIABLES & CONSTANTS
-// Run standalone: `go run ./01-variables-and-constants` (from 01-data-types)
+// `go run ./01-variables-and-constants` (from 01-data-types)
 // ============================================================================
 
 func main() {
