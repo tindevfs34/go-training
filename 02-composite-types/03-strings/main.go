@@ -8,7 +8,7 @@ import (
 
 // ============================================================================
 // TOPIC 03: STRINGS (Immutable Byte Slices, Slicing & strings.Builder)
-// Run standalone: `go run ./03-strings` (from 02-composite-types)
+// `go run ./03-strings` (from 02-composite-types)
 // ============================================================================
 
 func main() {
