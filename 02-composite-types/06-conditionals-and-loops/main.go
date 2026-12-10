@@ -8,7 +8,7 @@ import (
 
 // ============================================================================
 // TOPIC 06: CONDITIONALS & LOOPS
-// Run standalone: `go run ./06-conditionals-and-loops` (from 02-composite-types)
+// `go run ./06-conditionals-and-loops` (from 02-composite-types)
 // ============================================================================
 
 func main() {
